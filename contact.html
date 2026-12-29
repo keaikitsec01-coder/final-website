@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-BW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact VAGAS | Fridge Rentals for Students, Botswana</title>
+  <meta name="description" content="Contact VAGAS on WhatsApp about student fridge rentals in Botswana, your current rental, or bringing VAGAS to your campus.">
+  <link rel="canonical" href="https://YOUR-DOMAIN.co.bw/contact.html">
+  <meta name="theme-color" content="#071735">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VAGAS">
+  <meta property="og:locale" content="en_BW">
+  <meta property="og:title" content="Contact VAGAS | Fridge Rentals for Students, Botswana">
+  <meta property="og:description" content="Contact VAGAS on WhatsApp about student fridge rentals in Botswana, your current rental, or bringing VAGAS to your campus.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.co.bw/contact.html">
+  <meta property="og:image" content="https://YOUR-DOMAIN.co.bw/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VAGAS student fridge rentals in Botswana">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts are self-hosted (assets/fonts): Bricolage Grotesque + Figtree -->
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/form-utils.js" defer></script>
+  <script src="js/contact-form.js" defer></script>
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Main">
+      <a href="index.html">Home</a><a href="packages.html">Packages</a><a href="how-it-works.html">How it works</a><a href="rent.html">Rent a Fridge</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+    </nav>
+  </noscript>
+
+<main id="main">
+
+  <header class="page-head">
+    <div class="container">
+      <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+      <h1>Talk to VAGAS</h1>
+      <p>Questions about renting, your current fridge or bringing VAGAS to your campus? We're on WhatsApp.</p>
+    </div>
+  </header>
+
+  <section class="section section--tight">
+    <div class="container contact-layout">
+
+      <div class="stack">
+        <div class="wa-card">
+          <h2>The fastest way to reach us</h2>
+          <p>Send a WhatsApp message and a person from VAGAS will reply.</p>
+          <a class="btn btn-whatsapp" data-whatsapp href="#"><span data-icon="whatsapp"></span>Chat on WhatsApp</a>
+        </div>
+        <div class="panel" style="margin-top:1.25rem">
+          <div data-contact-details></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 style="font-size:var(--step-2)">Send a message</h2>
+        <p class="muted">Write your message here and we'll open WhatsApp with it ready to send. Want to rent? The <a href="rent.html">rental form</a> collects everything VAGAS needs.</p>
+
+        <form class="form" data-contact-form novalidate>
+          <div class="form-alert" data-form-summary role="alert" tabindex="-1" hidden></div>
+
+          <div class="field" data-field="contactName">
+            <label for="contactName">Your name<span class="req" aria-hidden="true">*</span></label>
+            <input class="input" id="contactName" name="contactName" type="text" autocomplete="name" required aria-required="true" aria-describedby="contactName-error">
+            <p class="field__error" id="contactName-error"></p>
+          </div>
+
+          <div class="field" data-field="contactPhone">
+            <label for="contactPhone">Phone number <span class="optional">(optional)</span></label>
+            <input class="input" id="contactPhone" name="contactPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="71 234 567" aria-describedby="contactPhone-error">
+            <p class="field__error" id="contactPhone-error"></p>
+          </div>
+
+          <div class="field" data-field="contactTopic">
+            <label for="contactTopic">What's it about?<span class="req" aria-hidden="true">*</span></label>
+            <select class="select" id="contactTopic" name="contactTopic" required aria-required="true" aria-describedby="contactTopic-error">
+              <option value="">Choose a topic</option>
+              <option>General question</option>
+              <option>Question about packages or prices</option>
+              <option>Help with my current rental</option>
+              <option>Bring VAGAS to my campus</option>
+              <option>Business or partnership inquiry</option>
+            </select>
+            <p class="field__error" id="contactTopic-error"></p>
+          </div>
+
+          <div class="field" data-field="contactMessage">
+            <label for="contactMessage">Message<span class="req" aria-hidden="true">*</span></label>
+            <textarea class="textarea" id="contactMessage" name="contactMessage" maxlength="1000" required aria-required="true" aria-describedby="contactMessage-error"></textarea>
+            <p class="field__error" id="contactMessage-error"></p>
+          </div>
+
+          <button class="btn btn-dark btn-block" type="submit"><span data-icon="whatsapp"></span>Send on WhatsApp</button>
+        </form>
+
+        <div class="form-success" data-contact-success tabindex="-1" hidden aria-live="polite">
+          <span class="form-success__icon" data-icon="check"></span>
+          <h2 style="font-size:var(--step-2)">Your message is ready</h2>
+          <p class="mb-0" data-contact-lead></p>
+          <div class="btn-row">
+            <a class="btn btn-whatsapp" data-contact-wa data-whatsapp href="https://wa.me/" target="_blank" rel="noopener"><span data-icon="whatsapp"></span>Open WhatsApp</a>
+            <button class="btn btn-outline" type="button" data-contact-reset>Write another message</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-BW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rent a Fridge | Student Fridge Rental Inquiry | VAGAS</title>
+  <meta name="description" content="Send a fridge rental inquiry to VAGAS in two minutes. Choose a 50 L or 90 L bar fridge for the semester, tell us where you stay, and send it on WhatsApp.">
+  <link rel="canonical" href="https://YOUR-DOMAIN.co.bw/rent.html">
+  <meta name="theme-color" content="#071735">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VAGAS">
+  <meta property="og:locale" content="en_BW">
+  <meta property="og:title" content="Rent a Fridge | Student Fridge Rental Inquiry | VAGAS">
+  <meta property="og:description" content="Send a fridge rental inquiry to VAGAS in two minutes. Choose a 50 L or 90 L bar fridge for the semester, tell us where you stay, and send it on WhatsApp.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.co.bw/rent.html">
+  <meta property="og:image" content="https://YOUR-DOMAIN.co.bw/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VAGAS student fridge rentals in Botswana">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts are self-hosted (assets/fonts): Bricolage Grotesque + Figtree -->
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/pricing.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/form-utils.js" defer></script>
+  <script src="js/rental-form.js" defer></script>
+</head>
+<body data-page="rent">
+  <div id="site-header"></div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Main">
+      <a href="index.html">Home</a><a href="packages.html">Packages</a><a href="how-it-works.html">How it works</a><a href="rent.html">Rent a Fridge</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+    </nav>
+  </noscript>
+
+<main id="main">
+
+  <header class="page-head">
+    <div class="container">
+      <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Rent a fridge</li></ol>
+      <h1>Rent a fridge</h1>
+      <p>Tell us what you need. It takes about two minutes, and your inquiry goes to VAGAS on WhatsApp.</p>
+    </div>
+  </header>
+
+  <section class="section section--tight">
+    <div class="container rent-layout">
+
+      <div class="rent-main">
+        <form class="form" id="rental-form" data-rental-form novalidate aria-describedby="form-intro">
+          <p id="form-intro" class="muted mb-0">Fields marked <span class="req" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+
+          <div class="form-alert" data-form-summary role="alert" tabindex="-1" hidden></div>
+
+          <!-- 1. About you -->
+          <fieldset class="form-section">
+            <legend><span class="form-section__num" aria-hidden="true">1</span>About you</legend>
+
+            <div class="field-row">
+              <div class="field" data-field="firstName">
+                <label for="firstName">Name<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="firstName" name="firstName" type="text" autocomplete="given-name" required aria-required="true" aria-describedby="firstName-error">
+                <p class="field__error" id="firstName-error"></p>
+              </div>
+              <div class="field" data-field="surname">
+                <label for="surname">Surname<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="surname" name="surname" type="text" autocomplete="family-name" required aria-required="true" aria-describedby="surname-error">
+                <p class="field__error" id="surname-error"></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field" data-field="phone">
+                <label for="phone">Contact number<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="71 234 567" required aria-required="true" aria-describedby="phone-hint phone-error">
+                <p class="field__hint" id="phone-hint">Preferably the number you use on WhatsApp.</p>
+                <p class="field__error" id="phone-error"></p>
+              </div>
+              <div class="field" data-field="studentId">
+                <label for="studentId">Student ID<span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="studentId" name="studentId" type="text" inputmode="numeric" autocomplete="off" placeholder="24012345" required aria-required="true" aria-describedby="studentId-hint studentId-error">
+                <p class="field__hint" id="studentId-hint">As shown on your student card.</p>
+                <p class="field__error" id="studentId-error"></p>
+              </div>
+            </div>
+
+            <div class="field" data-field="email">
+              <label for="email">Email address <span class="optional">(optional)</span></label>
+              <input class="input" id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+              <p class="field__error" id="email-error"></p>
+            </div>
+          </fieldset>
+
+          <hr class="form-divider">
+
+          <!-- 2. Your studies -->
+          <fieldset class="form-section">
+            <legend><span class="form-section__num" aria-hidden="true">2</span>Your studies</legend>
+
+            <div class="field" data-field="institution">
+              <label for="institution">Institution / university<span class="req" aria-hidden="true">*</span></label>
+              <select class="select" id="institution" name="institution" required aria-required="true" aria-describedby="institution-note institution-error"></select>
+              <p class="note field__info" id="institution-note" data-institution-note hidden></p>
+              <p class="field__error" id="institution-error"></p>
+            </div>
+
+            <div class="field" data-field="institutionOther" hidden>
+              <label for="institutionOther">Name of your institution<span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="institutionOther" name="institutionOther" type="text" aria-describedby="institutionOther-error">
+              <p class="field__error" id="institutionOther-error"></p>
+            </div>
+
+            <div class="field" data-field="programme">
+              <label for="programme">Programme of study<span class="req" aria-hidden="true">*</span></label>
+              <select class="select" id="programme" name="programme" required aria-required="true" aria-describedby="programme-error"></select>
+              <p class="field__error" id="programme-error"></p>
+            </div>
+
+            <div class="field" data-field="programmeOther" hidden>
+              <label for="programmeOther"><span class="label-text">Name of your programme</span><span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="programmeOther" name="programmeOther" type="text" placeholder="For example: BSc Physics" aria-describedby="programmeOther-error">
+              <p class="field__error" id="programmeOther-error"></p>
+            </div>
+
+            <div class="field" data-field="levelOfStudy">
+              <label for="levelOfStudy">Level of study<span class="req" aria-hidden="true">*</span></label>
+              <select class="select" id="levelOfStudy" name="levelOfStudy" required aria-required="true" aria-describedby="levelOfStudy-error"></select>
+              <p class="field__error" id="levelOfStudy-error"></p>
+            </div>
+          </fieldset>
+
+          <hr class="form-divider">
+
+          <!-- 3. Where you live -->
+          <fieldset class="form-section">
+            <legend><span class="form-section__num" aria-hidden="true">3</span>Where you live</legend>
+
+            <div class="field" data-field="accommodationType" role="radiogroup" aria-labelledby="acc-label" aria-describedby="accommodationType-error">
+              <span class="field__label" id="acc-label">Residence type<span class="req" aria-hidden="true">*</span></span>
+              <div class="choices choices--2" data-accommodation-options></div>
+              <p class="field__error" id="accommodationType-error"></p>
+            </div>
+
+            <div class="field" data-field="location">
+              <label for="location"><span class="label-text">Accommodation</span><span class="req" aria-hidden="true">*</span></label>
+              <input class="input" id="location" name="location" type="text" autocomplete="off" required aria-required="true" aria-describedby="location-hint location-error">
+              <p class="field__hint" id="location-hint">Your block and room, for example: Block C, room 12. Off campus: the area and the name of your place.</p>
+              <p class="field__error" id="location-error"></p>
+            </div>
+          </fieldset>
+
+          <hr class="form-divider">
+
+          <!-- 4. Your rental -->
+          <fieldset class="form-section">
+            <legend><span class="form-section__num" aria-hidden="true">4</span>Your rental</legend>
+
+            <div class="field" data-field="package" role="radiogroup" aria-labelledby="pkg-label" aria-describedby="package-error">
+              <span class="field__label" id="pkg-label">Fridge size<span class="req" aria-hidden="true">*</span></span>
+              <div class="choices choices--2" data-package-options></div>
+              <p class="field__error" id="package-error"></p>
+            </div>
+
+            <div class="field" data-field="startDate">
+              <label for="startDate">Preferred start date <span class="optional">(optional)</span></label>
+              <input class="input" id="startDate" name="startDate" type="date" aria-describedby="startDate-hint startDate-error">
+              <p class="field__hint" id="startDate-hint">VAGAS will confirm the actual start date with you.</p>
+              <p class="field__error" id="startDate-error"></p>
+            </div>
+
+            <div class="field" data-field="notes">
+              <label for="notes">Additional information <span class="optional">(optional)</span></label>
+              <textarea class="textarea" id="notes" name="notes" maxlength="500" aria-describedby="notes-count"></textarea>
+              <span class="field__count" id="notes-count" data-notes-count>0 / 500</span>
+            </div>
+          </fieldset>
+
+          <div class="field" data-field="consent">
+            <label class="check" for="consent">
+              <input type="checkbox" id="consent" name="consent" required aria-required="true" aria-describedby="consent-error">
+              <span>I understand this is a rental <strong>inquiry, not a confirmed booking</strong>. VAGAS will contact me to confirm availability and rental arrangements.<span class="req" aria-hidden="true">*</span></span>
+            </label>
+            <p class="field__error" id="consent-error"></p>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit"><span data-icon="whatsapp"></span>Send inquiry on WhatsApp</button>
+          <p class="muted mb-0" style="font-size:.9375rem">This opens WhatsApp with your details filled in. Your inquiry is sent only when you press Send in WhatsApp. Nothing is stored on this website.</p>
+        </form>
+
+        <!-- Success state -->
+        <div class="form-success" data-form-success tabindex="-1" hidden aria-live="polite">
+          <span class="form-success__icon" data-icon="check"></span>
+          <h2>Your inquiry is ready to send</h2>
+          <p class="lead mb-0" data-success-lead></p>
+          <div class="note">
+            <span data-icon="info"></span>
+            <p><strong>This is not a booking yet.</strong> VAGAS will reply to confirm availability, your start date and the rental arrangements.</p>
+          </div>
+          <p class="note" data-success-nonumber hidden><span class="ph" data-public="If WhatsApp asks you to choose a contact, use the VAGAS number on the Contact page.">No WhatsApp number is set yet, so WhatsApp will ask the student to choose a contact. Add the number in js/config.js.</span></p>
+          <p class="form-success__ref">Your reference: <strong data-success-ref></strong></p>
+          <pre class="message-preview" data-success-message aria-label="Your WhatsApp message"></pre>
+          <div class="btn-row">
+            <a class="btn btn-whatsapp" data-success-wa data-whatsapp href="https://wa.me/" target="_blank" rel="noopener"><span data-icon="whatsapp"></span>Open WhatsApp</a>
+            <button class="btn btn-outline" type="button" data-copy-message><span data-icon="copy"></span><span>Copy message</span></button>
+          </div>
+          <p class="mb-0"><button class="btn-plain" type="button" data-edit-inquiry>Edit my details</button></p>
+        </div>
+      </div>
+
+      <aside class="rent-aside" aria-label="Your selection and next steps">
+        <figure class="photo photo--landscape aside-photo">
+          <img src="assets/images/photos/fridge-open-white.jpg" width="1200" height="1096" loading="lazy"
+               alt="A clean white VAGAS bar fridge with its door open">
+        </figure>
+        <div class="aside-card aside-card--night">
+          <h2>Your fridge</h2>
+          <div data-selection aria-live="polite"></div>
+        </div>
+        <div class="aside-card aside-card--frost">
+          <h2>What happens next</h2>
+          <ol class="next-steps">
+            <li>WhatsApp opens with your inquiry. Press Send.</li>
+            <li>VAGAS checks availability of your fridge size.</li>
+            <li>VAGAS contacts you to agree the start date and arrangements.</li>
+            <li>Your rental is confirmed once the details are agreed.</li>
+          </ol>
+        </div>
+        <p class="muted" style="font-size:.9375rem;margin:0">Prefer to chat first? <a data-whatsapp href="#">Message VAGAS on WhatsApp</a>.</p>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
